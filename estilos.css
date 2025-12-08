@@ -1,0 +1,100 @@
+:root{
+  --fondo: #ffd6e8; 
+  --card: #ffffff;
+  --texto: #4a4a4a;
+  --accent: #ff77b4;
+  --sombra: rgba(0,0,0,0.08);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html,body{
+  height:100%;
+}
+
+body{
+  margin:0;
+  background: var(--fondo);
+  color:var(--texto);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+}
+
+.container{
+  width:100%;
+  max-width:720px;
+  text-align:center;
+}
+
+header{
+  margin-bottom:1.2rem;
+}
+
+h1{
+  margin:0;
+  font-size:1.6rem;
+  color:#cc4d82;
+}
+
+p.lead{
+  margin:0.4rem 0 1.2rem;
+  color:#7a5d6d;
+}
+
+.card{
+  background:var(--card);
+  padding:1.6rem;
+  border-radius:12px;
+  box-shadow:0 4px 12px var(--sombra);
+  text-align:center;
+  border:1px solid #f4b8d1;
+}
+
+.mensaje{
+  font-size:1.25rem;
+  margin:1rem 0 0.6rem;
+  font-weight:600;
+  color:#cc4d82;
+}
+
+.detalle{
+  color:#7a5d6d;
+  margin-bottom:1rem;
+}
+
+.btns{
+  display:flex;
+  gap:0.5rem;
+  justify-content:center;
+  margin-top:1rem;
+}
+
+button{
+  border:0;
+  padding:0.6rem 0.9rem;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  background:var(--accent);
+  color:white;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+button.secondary{
+  background:transparent;
+  color:var(--texto);
+  border:1px solid #e9b4c9;
+  box-shadow:none;
+}
+
+footer{
+  margin-top:0.8rem;
+  font-size:0.85rem;
+  color:#7a5d6d;
+}
+
+@media (max-width:420px){
+  h1{font-size:1.2rem}
+  .mensaje{font-size:1.05rem}
+}
